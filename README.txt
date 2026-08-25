@@ -1,8 +1,16 @@
-RUIN RUSH MOBILE - GitHub Pages
+RUIN RUSH PORTRAIT - GitHub Pages
 
-Steuerung:
-- links/rechts wischen: Spur wechseln
-- nach oben wischen: springen
-- nach unten wischen: ducken
+Diese Version ist fuer Smartphones im Hochkantformat optimiert.
 
-Das Spiel ist als PWA vorbereitet und funktioniert nach dem ersten Laden auch offline.
+Installation auf GitHub Pages:
+1. ZIP entpacken.
+2. Alle Dateien direkt in das Stammverzeichnis des GitHub-Repositories hochladen.
+3. GitHub: Settings > Pages > Deploy from a branch > main > /(root).
+4. Die GitHub-Pages-Adresse auf dem Smartphone oeffnen.
+
+Wischsteuerung:
+- links/rechts: Spur wechseln
+- nach oben: springen
+- nach unten: ducken
+
+Enthalten: Zwei-Treffer-System, Vibration, PWA-Vollbild, Offline-Cache und lokaler Bestwert.

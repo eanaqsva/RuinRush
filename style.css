@@ -9,7 +9,12 @@ button{font:inherit}
 .hud-right{display:flex;gap:8px}.pill{min-width:72px;padding:9px 13px;border:1px solid #ffffff20;background:#0009;backdrop-filter:blur(12px);border-radius:17px;box-shadow:0 8px 24px #0004}.pill small{display:block;font-size:9px;letter-spacing:.13em;color:#ffffffa0}.pill strong{font-size:21px}.pill span{margin-right:7px;color:#ffd04d}
 .overlay{position:fixed;z-index:6;inset:0;display:grid;place-items:center;padding:24px;background:#07100bb5;backdrop-filter:blur(3px)}
 .panel{width:min(520px,92vw);text-align:center}.eyebrow{font-size:12px;letter-spacing:.32em;color:#ffd46f;font-weight:800}.panel h1{font-size:clamp(52px,12vw,92px);line-height:.8;margin:12px 0 25px;font-weight:950;letter-spacing:-.055em}.panel h1 em{font-style:normal;color:#ffd04d}.panel>p:not(.eyebrow):not(.best){color:#ffffffa8;line-height:1.5;max-width:440px;margin:0 auto}.panel button{border:0;border-radius:17px;padding:15px 30px;margin-top:25px;background:#ffd04d;color:#17231b;font-weight:900;font-size:17px;box-shadow:0 12px 40px #0006}.panel button:active{transform:scale(.97)}.best{color:#ffe49a;margin-top:15px}.result{padding:25px;background:#1d2b22;border:1px solid #ffffff1b;border-radius:28px;box-shadow:0 20px 70px #000a}.result h2{font-size:34px;margin:5px 0 20px}.trophy{font-size:45px;color:#ffd04d}.results{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.results div{background:#0004;padding:12px 5px;border-radius:14px}.results strong,.results small{display:block}.results strong{font-size:22px}.results small{font-size:10px;color:#ffffff70;margin-top:5px}.result button{width:100%}
-.rotate{position:fixed;z-index:10;inset:0;display:grid;place-items:center;text-align:center;padding:25px;background:#101a14}.rotate b{display:block;font-size:54px;color:#ffd04d}.rotate h2{margin:8px}.rotate p{color:#ffffff90}
 .hint{position:fixed;z-index:5;bottom:max(15px,env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);padding:8px 16px;border-radius:999px;background:#0009;color:#ffffffa0;font-size:11px;letter-spacing:.14em;pointer-events:none}
-@media (orientation:portrait) and (max-width:900px){.rotate{display:grid!important}}
 @media (max-height:450px){.panel h1{font-size:54px;margin:7px 0 14px}.panel button{margin-top:15px;padding:12px 25px}.panel>p:not(.eyebrow):not(.best){font-size:13px}.pill{padding:7px 11px}.pill strong{font-size:18px}}
+
+@media (orientation:portrait){
+  .hud{top:max(8px,env(safe-area-inset-top));left:max(8px,env(safe-area-inset-left));right:max(8px,env(safe-area-inset-right))}
+  .hud-right{gap:5px}.pill{min-width:58px;padding:8px 9px;border-radius:14px}.pill strong{font-size:18px}.pill span{margin-right:4px}
+  .panel{width:min(390px,90vw)}.panel h1{font-size:clamp(58px,20vw,88px);margin-bottom:24px}
+  .hint{bottom:max(22px,env(safe-area-inset-bottom))}
+}
