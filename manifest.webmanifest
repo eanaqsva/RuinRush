@@ -1,0 +1,17 @@
+{
+  "name": "Ruin Rush",
+  "short_name": "Ruin Rush",
+  "start_url": "./",
+  "display": "fullscreen",
+  "background_color": "#17231b",
+  "theme_color": "#17231b",
+  "orientation": "landscape",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

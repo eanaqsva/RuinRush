@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+  <meta name="theme-color" content="#17231b">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Ruin Rush">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="style.css">
+  <title>Ruin Rush</title>
+</head>
+<body>
+  <canvas id="game" aria-label="Ruin Rush Spielfeld"></canvas>
+
+  <section id="hud" class="hud hidden">
+    <div class="pill"><small>PUNKTE</small><strong id="score">0</strong></div>
+    <div class="hud-right">
+      <div class="pill"><span>♥</span><strong id="lives">2</strong></div>
+      <div class="pill"><span>●</span><strong id="coins">0</strong></div>
+      <div class="pill"><span>»</span><strong id="speed">10</strong></div>
+    </div>
+  </section>
+
+  <section id="menu" class="overlay">
+    <div class="panel">
+      <p class="eyebrow">ENDLESS RUNNER</p>
+      <h1>RUIN<br><em>RUSH</em></h1>
+      <p>Wische seitlich zum Spurwechsel, nach oben zum Springen und nach unten zum Ducken.</p>
+      <button id="start">Lauf starten</button>
+      <p id="bestText" class="best"></p>
+    </div>
+  </section>
+
+  <section id="dead" class="overlay hidden">
+    <div class="panel result">
+      <div class="trophy">★</div>
+      <h2>Lauf beendet</h2>
+      <div class="results">
+        <div><strong id="finalScore">0</strong><small>Punkte</small></div>
+        <div><strong id="finalCoins">0</strong><small>Münzen</small></div>
+        <div><strong id="finalBest">0</strong><small>Bestwert</small></div>
+      </div>
+      <button id="restart">Noch einmal</button>
+    </div>
+  </section>
+
+  <section id="rotate" class="rotate hidden">
+    <div><b>↻</b><h2>Gerät drehen</h2><p>Ruin Rush spielt sich am besten im Querformat.</p></div>
+  </section>
+
+  <div id="hint" class="hint hidden">WISCHEN: ← → ↑ ↓</div>
+  <script src="app.js"></script>
+</body>
+</html>
